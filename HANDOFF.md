@@ -203,12 +203,24 @@ Rules that survive all steps: WORKLOG append-only; no peeking at
   heredoc, then `python3 -c "import ast; ast.parse(...)"`, then `touch`
   the file (stale-bytecode invalidation). Verify true file state with the
   Read/Grep tools on the Windows path, not via the mount.
+- **Git from the sandbox leaves stale locks.** The mount can create files
+  but not unlink them, so each `git add`/`git commit` may leave
+  `.git/index.lock` or `.git/HEAD.lock` behind and the next git call
+  aborts. `rm` fails; `mv` works. Before each git call:
+  `for l in HEAD.lock index.lock; do [ -e ".git/$l" ] && mv ".git/$l" ".git/trash_$l.$$"; done`
+  (harmless `.git/trash_*` files accumulate; they are inside .git so
+  nothing is tracked). Run one git command per bash call. Simpler
+  alternative: have the owner run git in PowerShell, where locks behave.
 - **SEC fair access:** every EDGAR/data.sec.gov request uses User-Agent
   "stock_ranker research fahmed71@gatech.edu", paced ~0.12s.
 - Suspicious vendor prices: `scripts/disposition_soft_flags.py`
   classifies; genuine moves get annotated (e.g., SATS +70% = real
   EchoStar/AT&T spectrum 8-K), never excluded silently.
-- Tests: `python -m unittest discover -s tests` — 55 green as of today.
+- Tests: the external + Stage 0 + Track B suites run fast and are the
+  ones that matter for current work — 63 green as of 2026-07-24:
+  `python -m unittest tests.test_momentum_ledger tests.test_xbrl_spine tests.test_events_spine tests.test_form4_spine tests.test_f13_spine tests.test_stage0_external tests.test_calendar_features`
+  Full `discover -s tests` also pulls the slow price-branch suites
+  (pipeline smoke etc.) and can exceed a sandbox timeout; run it locally.
 
 ## Owner communication style
 
