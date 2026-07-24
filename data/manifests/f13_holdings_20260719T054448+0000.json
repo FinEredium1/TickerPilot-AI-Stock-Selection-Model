@@ -1,0 +1,30 @@
+{
+  "name": "f13_holdings",
+  "created_utc": "2026-07-19T05:44:48+00:00",
+  "src_tree_sha256": "abdb123ad057c0cfeafe8d7ed42eb541598a58753429a41abce3a424f6d004e7",
+  "inputs": [
+    {
+      "path": "data\\external\\cusip_bridge.parquet",
+      "sha256": "d0e609dba4c7370d9d56fb5902062397641d3bd631a0d7f6dd403db12bebc8a1",
+      "bytes": 18619,
+      "mtime_utc": "2026-07-19T05:19:04.747598+00:00"
+    }
+  ],
+  "outputs": [
+    {
+      "path": "data\\external\\f13_holdings.parquet",
+      "sha256": "4f146d74ea8c924fc7e0ee27e55abd9bc446119fe94e2c726bd17f8714c2b4b8",
+      "bytes": 744212973,
+      "mtime_utc": "2026-07-19T05:44:48.338009+00:00"
+    },
+    {
+      "path": "data\\external\\f13_provenance.csv",
+      "sha256": "7471d5b3618807b8f5cea2305e2e5acae678da363071e43746039037bf151bd2",
+      "bytes": 6169,
+      "mtime_utc": "2026-07-19T05:44:48.402226+00:00"
+    }
+  ],
+  "extra": {
+    "files": 53
+  }
+}

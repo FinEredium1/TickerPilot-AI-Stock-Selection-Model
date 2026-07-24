@@ -1,0 +1,19 @@
+{
+  "name": "cusip_bridge",
+  "created_utc": "2026-07-19T05:19:04+00:00",
+  "src_tree_sha256": "abdb123ad057c0cfeafe8d7ed42eb541598a58753429a41abce3a424f6d004e7",
+  "inputs": [],
+  "outputs": [
+    {
+      "path": "data\\external\\cusip_bridge.parquet",
+      "sha256": "d0e609dba4c7370d9d56fb5902062397641d3bd631a0d7f6dd403db12bebc8a1",
+      "bytes": 18619,
+      "mtime_utc": "2026-07-19T05:19:04.747598+00:00"
+    }
+  ],
+  "extra": {
+    "halfmonths_ingested": 208,
+    "halfmonths_missing": 142,
+    "halfmonths_failed": []
+  }
+}

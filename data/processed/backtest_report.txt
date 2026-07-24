@@ -1,0 +1,31 @@
+Phase 3 backtest  |  top-10, buffer 15, 7.5bps/side, signal every 5 exchange sessions, exec lag 1 session
+common executable period 2019-01-15 to 2026-07-02  (1876 exchange sessions)
+Missing held returns and benchmark quotes: fail closed (no 0% imputation)
+
+v2_net                       CAGR +10.72%  Vol 23.45%  Sharpe +0.55  MaxDD -41.59%  Total +113.49%
+v2_gross                     CAGR +15.16%  Vol 23.44%  Sharpe +0.72  MaxDD -37.03%  Total +185.92%
+naive_momentum_net           CAGR +49.08%  Vol 35.73%  Sharpe +1.30  MaxDD -36.83%  Total +1854.85%
+ew_universe_buy_hold         CAGR +16.57%  Vol 19.97%  Sharpe +0.87  MaxDD -38.38%  Total +213.20%
+ew_universe_buy_hold_net     CAGR +16.54%  Vol 19.97%  Sharpe +0.87  MaxDD -38.38%  Total +212.46%
+spy_buy_hold                 CAGR +16.86%  Vol 19.42%  Sharpe +0.90  MaxDD -33.72%  Total +218.96%
+
+Paired active-return diagnostics:
+v2_net minus naive_momentum_net  active ann -33.43%  tracking err 31.82%  IR -1.05  HAC(5) mean-t -2.98
+v2_net minus EW cost-free        active ann  -4.40%  tracking err 18.94%  IR -0.23  HAC(5) mean-t -0.64
+v2_net minus EW costed           active ann  -4.36%  tracking err 18.94%  IR -0.23  HAC(5) mean-t -0.64
+
+v2 turnover: mean 103.8%/rebalance, 52.3x NAV/year traded; exact terminal cost drag 72.43%
+naive momentum turnover: mean 30.2%/rebalance, 15.2x NAV/year traded
+annual EW turnover: mean 39.3%/rebalance; exact terminal cost drag 0.74%
+
+By-year returns:
+      v2_net v2_gross naive_momentum_net ew_universe_buy_hold ew_universe_buy_hold_net spy_buy_hold
+date                                                                                               
+2019  +31.7%   +37.7%             +21.9%               +25.0%                   +24.9%       +26.0%
+2020  +13.4%   +16.8%             +92.6%               +16.8%                   +16.8%       +18.3%
+2021  +26.3%   +29.8%             +29.4%               +29.7%                   +29.7%       +28.7%
+2022   -4.7%    -2.6%              -9.4%               -11.9%                   -12.0%       -18.2%
+2023   -3.7%    -0.0%             +51.4%               +23.8%                   +23.8%       +26.2%
+2024  +26.3%   +32.6%             +44.9%               +15.5%                   +15.5%       +24.9%
+2025   -2.8%    +3.6%             +62.6%               +15.2%                   +15.1%       +17.7%
+2026   +0.5%    +2.6%             +99.0%               +14.0%                   +14.0%        +9.5%

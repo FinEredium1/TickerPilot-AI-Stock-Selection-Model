@@ -1,0 +1,13 @@
+{
+  "name": "unittest_probe",
+  "created_utc": "2026-07-19T01:26:31+00:00",
+  "src_tree_sha256": "d1f36de7226caba024c19a7f2fba5a37be4ee01294b1c1420861c4d9c97dbc15",
+  "inputs": [
+    {
+      "path": "does_not_exist.bin",
+      "status": "MISSING"
+    }
+  ],
+  "outputs": [],
+  "extra": {}
+}

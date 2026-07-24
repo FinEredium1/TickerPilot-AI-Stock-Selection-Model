@@ -1,0 +1,28 @@
+{
+  "name": "soft_flag_dispositions",
+  "created_utc": "2026-07-19T01:35:03+00:00",
+  "src_tree_sha256": "36d3d889e8c9e828da3c935d1003db44111d9bab4eb2f57f70146649de91a058",
+  "inputs": [
+    {
+      "path": "data/processed/validation_report.txt",
+      "sha256": "bc5da5864779b5c93d4ae3de661a7eff5c6f9dba92ed6839ef1417d7192f6788",
+      "bytes": 1252,
+      "mtime_utc": "2026-07-07T05:49:09.708002+00:00"
+    },
+    {
+      "path": "data/processed/panel.parquet",
+      "sha256": "eef84f5378db8d7b0381c7ccd984655d67297d90cb3ecef134655b28d6e624a3",
+      "bytes": 70107026,
+      "mtime_utc": "2026-07-07T05:48:03.022220+00:00"
+    }
+  ],
+  "outputs": [
+    {
+      "path": "data/raw/soft_flag_dispositions.csv",
+      "sha256": "6168de00111fea62b9743f51f51de2fa9decd515959e8254bb479a797e0dc721",
+      "bytes": 1799,
+      "mtime_utc": "2026-07-19T01:35:03.410884+00:00"
+    }
+  ],
+  "extra": {}
+}

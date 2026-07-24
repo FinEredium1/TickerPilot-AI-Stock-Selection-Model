@@ -1,0 +1,62 @@
+{
+  "name": "xbrl_facts",
+  "created_utc": "2026-07-19T17:33:55+00:00",
+  "src_tree_sha256": "0fe0e8a18081d498821648aa48e36ec811ed56a0638ac09b5e90d4e783f1d34a",
+  "inputs": [
+    {
+      "path": "data\\external\\form4_events.parquet",
+      "sha256": "c8a145dde098cf910282753aef90a3e6732f60994a3e20abce81bb340f6052df",
+      "bytes": 679687,
+      "mtime_utc": "2026-07-19T02:18:25.655085+00:00"
+    }
+  ],
+  "outputs": [
+    {
+      "path": "data\\external\\xbrl_facts.parquet",
+      "sha256": "55559e023cdfdd71bebd2b1b9dee83867f6b0ea5605a1ac09c3da37eeda17889",
+      "bytes": 4912763,
+      "mtime_utc": "2026-07-19T17:33:55.915463+00:00"
+    },
+    {
+      "path": "data\\external\\xbrl_provenance.csv",
+      "sha256": "ce091448e8b2ce46d8129aaba4e675d74f6c6cc01a65b4767949ed502a3b27e2",
+      "bytes": 6186,
+      "mtime_utc": "2026-07-19T17:33:55.934529+00:00"
+    }
+  ],
+  "extra": {
+    "quarters": 69,
+    "frozen_tag_groups": {
+      "revenue": [
+        "Revenues",
+        "RevenueFromContractWithCustomerExcludingAssessedTax",
+        "RevenueFromContractWithCustomerIncludingAssessedTax",
+        "SalesRevenueNet",
+        "SalesRevenueGoodsNet",
+        "SalesRevenueServicesNet"
+      ],
+      "operating_income": [
+        "OperatingIncomeLoss"
+      ],
+      "cfo": [
+        "NetCashProvidedByUsedInOperatingActivities",
+        "NetCashProvidedByUsedInOperatingActivitiesContinuingOperations"
+      ],
+      "net_income": [
+        "NetIncomeLoss",
+        "ProfitLoss"
+      ],
+      "assets": [
+        "Assets"
+      ],
+      "gross_profit": [
+        "GrossProfit"
+      ],
+      "shares_outstanding": [
+        "EntityCommonStockSharesOutstanding",
+        "CommonStockSharesOutstanding",
+        "CommonStockSharesIssued"
+      ]
+    }
+  }
+}

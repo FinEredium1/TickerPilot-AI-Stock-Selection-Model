@@ -1,0 +1,30 @@
+{
+  "name": "form4_events",
+  "created_utc": "2026-07-19T02:18:25+00:00",
+  "src_tree_sha256": "bd24c2c59483f79a8cceaaa88ccb81fa615ebd8f536b6c6b767eced5087c0601",
+  "inputs": [
+    {
+      "path": "data/raw/candidates.csv",
+      "sha256": "f595491a8d4f5c1864a304aa9da9c173d236eee98d6342ceba2ff5f36ab2f68b",
+      "bytes": 15503,
+      "mtime_utc": "2026-06-11T00:58:04.276765+00:00"
+    }
+  ],
+  "outputs": [
+    {
+      "path": "data\\external\\form4_events.parquet",
+      "sha256": "c8a145dde098cf910282753aef90a3e6732f60994a3e20abce81bb340f6052df",
+      "bytes": 679687,
+      "mtime_utc": "2026-07-19T02:18:25.655085+00:00"
+    },
+    {
+      "path": "data\\external\\form4_provenance.csv",
+      "sha256": "38ac9721e0cbdd2587c09a3f193af0b102168f3fba4c9ea1724fda973742fced",
+      "bytes": 7101,
+      "mtime_utc": "2026-07-19T02:18:25.664992+00:00"
+    }
+  ],
+  "extra": {
+    "quarters": 70
+  }
+}

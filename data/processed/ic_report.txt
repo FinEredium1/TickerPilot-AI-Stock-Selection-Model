@@ -1,0 +1,23 @@
+--- base ---
+period 2019-01-14 to 2026-07-06, 1872 days
+mean IC +0.0050   t-stat(naive) +0.99   %IC>0 50.4%
+t-stat(non-overlap, all 5 offsets): median +0.39   range [+0.13, +0.72]
+by year: 2019:-0.005  2020:-0.032  2021:-0.014  2022:-0.013  2023:+0.036  2024:+0.006  2025:+0.043  2026:+0.035
+
+--- v1_focused ---
+period 2019-01-14 to 2026-07-06, 1872 days
+mean IC +0.0064   t-stat(naive) +1.12   %IC>0 50.3%
+t-stat(non-overlap, all 5 offsets): median +0.59   range [+0.21, +0.65]
+by year: 2019:-0.014  2020:+0.002  2021:-0.021  2022:-0.027  2023:+0.024  2024:+0.013  2025:+0.053  2026:+0.036
+
+--- v2_alpha ---
+period 2019-01-14 to 2026-07-06, 1872 days
+mean IC +0.0243   t-stat(naive) +4.45   %IC>0 54.8%
+t-stat(non-overlap, all 5 offsets): median +2.09   range [+1.49, +2.32]
+by year: 2019:+0.064  2020:+0.039  2021:+0.019  2022:-0.010  2023:+0.008  2024:+0.033  2025:+0.018  2026:+0.026
+
+--- v3_21d ---
+period 2019-02-06 to 2026-07-06, 1840 days
+mean IC +0.0056   t-stat(naive) +1.02   %IC>0 49.9%
+t-stat(non-overlap, all 21 offsets): median +0.21   range [-0.18, +1.23]
+by year: 2019:-0.006  2020:+0.013  2021:-0.029  2022:-0.060  2023:+0.047  2024:+0.025  2025:+0.005  2026:+0.110
