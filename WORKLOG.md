@@ -950,6 +950,79 @@ Form 4; Berkshire AAPL 13F; Apple FY2023 10-K). No label or return data
 has touched any external feature. Next per HANDOFF.md: Track B momentum
 shadow ledger, Track A collectors, §10 PIT audit, Stage 2 freeze.
 
+### Git repository initialized (2026-07-24) — Stage 2 prerequisite
+
+Audit finding at session start: **the project was never under version
+control** (no .git), yet EXTERNAL_V1_PLAN.md ground rule 1 (reviewer
+round-2 finding #10) requires the frozen spec to be committed under an
+immutable git tag because "editable markdown alone no longer counts."
+Stage 2 could not have been satisfied as written.
+
+`git init` + `.gitignore` + first commit `54281c9` "Stage 1 complete:
+Stage 0 infra + four external_v1 SEC ingestion spines" — 78 files,
+14,596 lines, captured at the last pre-registration-neutral state (no
+label/return data has touched external features). Ignored: `*.parquet`,
+`data/raw/prices/`, `data/external/raw/` (9.6 GB of SEC archives),
+`.venv/`, `work_so_far/` (rebuilt per reviewer round). Committed
+instead: all code/tests/docs, `data/manifests/*.json` (SHA-256 of every
+artifact), provenance CSVs, candidates/exclusions/vendor-skip lists,
+universe.csv. Note: `work_so_far/` no longer exists on disk — it must be
+rebuilt from committed sources for reviewer round 3.
+
+### Track B BUILT: momentum shadow ledger (2026-07-24)
+
+`src/shadow/momentum_ledger.py` + `tests/test_momentum_ledger.py`
+(21 tests; external+Stage 0+Track B suites 63/63 green).
+
+Purpose: accumulate genuinely out-of-sample forward outcomes for the
+post-selection momentum hypothesis (mom_126_skip5 top-10/buffer-15
+weekly), whose historical record is worthless as evidence because it was
+chosen after seeing 2019–2026. Paper only; `capital_authorized` is a
+hardcoded False in the status report.
+
+FROZEN SPEC (changing any of it restarts the 104-week clock): score
+identical to build_features (`px.shift(5)/px.shift(126)-1` on the
+compounded clean-ret_1d index, 127 trailing observed sessions required);
+declared annual universe membership, no re-selection; top-10 with
+top-15 retention buffer; equal weights; 7.5 bps/side; EW declared
+universe primary benchmark, SPY secondary.
+
+Design decisions worth recording:
+1. **Two-phase append-only ledger.** `emit_signal` publishes a signal
+   block BEFORE any fill price exists and refuses to re-emit a date;
+   `record_fills` fills only blocks whose fill session already has
+   prices and refuses to double-fill; `accrue_outcomes` resumes strictly
+   after the last accrued session. Lookahead is structurally impossible
+   rather than merely avoided.
+2. **P&L timing = the benchmarked convention, not HANDOFF's phrasing.**
+   HANDOFF step B said "simulated fills at next open"; the hypothesis
+   was benchmarked with EXEC_LAG=1 (positions in force from the close of
+   session t+1). Freezing "exactly as benchmarked" wins, so P&L uses the
+   t+1 close convention. The next session's OPEN is still recorded per
+   fill (`fill_open`, `open_gap_bps` vs the signal close) purely as an
+   executability diagnostic — it measures what real-world entry slippage
+   would have been without contaminating the pre-registered comparison.
+3. **Missing return on a held name is a hard error**, never 0% — the
+   imputation that flatters dead positions.
+4. Costs charged on the fill session against one-sided traded notional
+   (same arithmetic as the Phase 3 engine, `bps * sum|dw|`); the status
+   report recomputes a 2x-cost stress but never as the headline.
+5. Weekly aggregation is by frozen signal week, so "weeks" in the gate
+   report means rebalance cycles, not calendar weeks.
+
+Run weekly (idempotent — safe to run repeatedly in a week):
+`python -m src.shadow.momentum_ledger` (add `--status` for a
+report-only view; `--asof YYYY-MM-DD` to replay a specific session).
+Writes data/shadow/momentum_{signals,fills,outcomes}.csv + manifest.
+
+**OPEN PRE-DECLARATION (must be set before ~104 weeks of outcomes
+accrue, i.e. before results can influence it):** the reviewer's gate is
+a positive paired *after-tax* active return. Weekly rebalancing implies
+short-term rates. The ledger stores pre-tax outcomes plus per-fill
+holding data; the marginal short-term rate to apply must be declared by
+the owner and recorded here BEFORE the 104-week evaluation. Not urgent
+(≥2 years out) but it is a pre-registration item, not a later choice.
+
 ### Session-handoff docs (2026-07-19)
 
 `HANDOFF.md` created at project root: cold-start orientation for future

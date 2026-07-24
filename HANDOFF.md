@@ -82,11 +82,25 @@ caught by verification and fixed (2009 acceptance format; dimensional
 `segments` leak — see WORKLOG). 0 ambiguous CUSIPs. No label/return data
 has touched any external feature.
 
+**2026-07-24:** repo now under git (`git init`, first commit `54281c9`;
+data artifacts gitignored, manifests/provenance committed) — this was a
+hard Stage 2 prerequisite that had never been done. **Track B built**
+(`src/shadow/momentum_ledger.py`, 21 tests; suites 63/63): append-only
+two-phase paper ledger, frozen spec, `capital_authorized` hardcoded
+False. Owner's first run pending.
+
 REMAINING (ordered — steps B→G below):
-1. Track B momentum shadow ledger, then Track A collectors.
-2. §10 PIT audit checklist (FEATURES.md §10) → Stage 2 freeze (git tag)
-   + reviewer round 3 via a rebuilt work_so_far/ bundle.
-3. (Offered, never requested: a `rank_check.py` decision-support tool.)
+1. Track B: owner runs `python -m src.shadow.momentum_ledger` weekly
+   (idempotent; consider Task Scheduler). Ledger is BUILT — nothing to
+   code unless the first run surfaces a defect.
+2. Track A forward collectors (GDELT/Wikipedia/jobs — archive only).
+3. §10 PIT audit checklist (FEATURES.md §10) → Stage 2 freeze (git tag)
+   + reviewer round 3 via a rebuilt work_so_far/ bundle (the old folder
+   was deleted; rebuild from committed sources).
+4. (Offered, never requested: a `rank_check.py` decision-support tool.)
+5. Open pre-declaration: the after-tax marginal rate for Track B's
+   104-week gate must be declared before outcomes accrue (WORKLOG
+   2026-07-24).
 
 ## Step-by-step: building the F1 XBRL spine (the next big task)
 
