@@ -1,0 +1,574 @@
+ticker,sector,status
+A,Health Care,current
+AAPL,Information Technology,current
+ABBV,Health Care,current
+ABNB,Consumer Discretionary,current
+ABT,Health Care,current
+ACGL,Financials,current
+ACN,Information Technology,current
+ADBE,Information Technology,current
+ADI,Information Technology,current
+ADM,Consumer Staples,current
+ADP,Industrials,current
+ADSK,Information Technology,current
+AEE,Utilities,current
+AEP,Utilities,current
+AES,Utilities,current
+AFL,Financials,current
+AIG,Financials,current
+AIZ,Financials,current
+AJG,Financials,current
+AKAM,Information Technology,current
+ALB,Materials,current
+ALGN,Health Care,current
+ALL,Financials,current
+ALLE,Industrials,current
+AMAT,Information Technology,current
+AMCR,Materials,current
+AMD,Information Technology,current
+AME,Industrials,current
+AMGN,Health Care,current
+AMP,Financials,current
+AMT,Real Estate,current
+AMZN,Consumer Discretionary,current
+ANET,Information Technology,current
+AON,Financials,current
+AOS,Industrials,current
+APA,Energy,current
+APD,Materials,current
+APH,Information Technology,current
+APO,Financials,current
+APP,Information Technology,current
+APTV,Consumer Discretionary,current
+ARE,Real Estate,current
+ARES,Financials,current
+ATO,Utilities,current
+AVB,Real Estate,current
+AVGO,Information Technology,current
+AVY,Materials,current
+AWK,Utilities,current
+AXON,Industrials,current
+AXP,Financials,current
+AZO,Consumer Discretionary,current
+BA,Industrials,current
+BAC,Financials,current
+BALL,Materials,current
+BAX,Health Care,current
+BBY,Consumer Discretionary,current
+BDX,Health Care,current
+BEN,Financials,current
+BF.B,Consumer Staples,current
+BG,Consumer Staples,current
+BIIB,Health Care,current
+BKNG,Consumer Discretionary,current
+BKR,Energy,current
+BLDR,Industrials,current
+BLK,Financials,current
+BMY,Health Care,current
+BNY,Financials,current
+BR,Industrials,current
+BRK.B,Financials,current
+BRO,Financials,current
+BSX,Health Care,current
+BX,Financials,current
+BXP,Real Estate,current
+C,Financials,current
+CAG,Consumer Staples,current
+CAH,Health Care,current
+CARR,Industrials,current
+CASY,Consumer Staples,current
+CAT,Industrials,current
+CB,Financials,current
+CBOE,Financials,current
+CBRE,Real Estate,current
+CCI,Real Estate,current
+CCL,Consumer Discretionary,current
+CDNS,Information Technology,current
+CDW,Information Technology,current
+CEG,Utilities,current
+CF,Materials,current
+CFG,Financials,current
+CHD,Consumer Staples,current
+CHRW,Industrials,current
+CHTR,Communication Services,current
+CI,Health Care,current
+CIEN,Information Technology,current
+CINF,Financials,current
+CL,Consumer Staples,current
+CLX,Consumer Staples,current
+CMCSA,Communication Services,current
+CME,Financials,current
+CMG,Consumer Discretionary,current
+CMI,Industrials,current
+CMS,Utilities,current
+CNC,Health Care,current
+CNP,Utilities,current
+COF,Financials,current
+COHR,Information Technology,current
+COIN,Financials,current
+COO,Health Care,current
+COP,Energy,current
+COR,Health Care,current
+COST,Consumer Staples,current
+CPAY,Financials,current
+CPB,Consumer Staples,current
+CPRT,Industrials,current
+CPT,Real Estate,current
+CRH,Materials,current
+CRL,Health Care,current
+CRM,Information Technology,current
+CRWD,Information Technology,current
+CSCO,Information Technology,current
+CSGP,Real Estate,current
+CSX,Industrials,current
+CTAS,Industrials,current
+CTSH,Information Technology,current
+CTVA,Materials,current
+CVNA,Consumer Discretionary,current
+CVS,Health Care,current
+CVX,Energy,current
+D,Utilities,current
+DAL,Industrials,current
+DASH,Consumer Discretionary,current
+DD,Materials,current
+DDOG,Information Technology,current
+DE,Industrials,current
+DECK,Consumer Discretionary,current
+DELL,Information Technology,current
+DG,Consumer Staples,current
+DGX,Health Care,current
+DHI,Consumer Discretionary,current
+DHR,Health Care,current
+DIS,Communication Services,current
+DLR,Real Estate,current
+DLTR,Consumer Staples,current
+DOC,Real Estate,current
+DOV,Industrials,current
+DOW,Materials,current
+DPZ,Consumer Discretionary,current
+DRI,Consumer Discretionary,current
+DTE,Utilities,current
+DUK,Utilities,current
+DVA,Health Care,current
+DVN,Energy,current
+DXCM,Health Care,current
+EA,Communication Services,current
+EBAY,Consumer Discretionary,current
+ECL,Materials,current
+ED,Utilities,current
+EFX,Industrials,current
+EG,Financials,current
+EIX,Utilities,current
+EL,Consumer Staples,current
+ELV,Health Care,current
+EME,Industrials,current
+EMR,Industrials,current
+EOG,Energy,current
+EPAM,Information Technology,current
+EQIX,Real Estate,current
+EQR,Real Estate,current
+EQT,Energy,current
+ERIE,Financials,current
+ES,Utilities,current
+ESS,Real Estate,current
+ETN,Industrials,current
+ETR,Utilities,current
+EVRG,Utilities,current
+EW,Health Care,current
+EXC,Utilities,current
+EXE,Energy,current
+EXPD,Industrials,current
+EXPE,Consumer Discretionary,current
+EXR,Real Estate,current
+F,Consumer Discretionary,current
+FANG,Energy,current
+FAST,Industrials,current
+FCX,Materials,current
+FDS,Financials,current
+FDX,Industrials,current
+FE,Utilities,current
+FFIV,Information Technology,current
+FICO,Information Technology,current
+FIS,Financials,current
+FISV,Financials,current
+FITB,Financials,current
+FIX,Industrials,current
+FOX,Communication Services,current
+FOXA,Communication Services,current
+FRT,Real Estate,current
+FSLR,Information Technology,current
+FTNT,Information Technology,current
+FTV,Industrials,current
+GD,Industrials,current
+GDDY,Information Technology,current
+GE,Industrials,current
+GEHC,Health Care,current
+GEN,Information Technology,current
+GEV,Industrials,current
+GILD,Health Care,current
+GIS,Consumer Staples,current
+GL,Financials,current
+GLW,Information Technology,current
+GM,Consumer Discretionary,current
+GNRC,Industrials,current
+GOOG,Communication Services,current
+GOOGL,Communication Services,current
+GPC,Consumer Discretionary,current
+GPN,Financials,current
+GRMN,Consumer Discretionary,current
+GS,Financials,current
+GWW,Industrials,current
+HAL,Energy,current
+HAS,Consumer Discretionary,current
+HBAN,Financials,current
+HCA,Health Care,current
+HD,Consumer Discretionary,current
+HIG,Financials,current
+HII,Industrials,current
+HLT,Consumer Discretionary,current
+HON,Industrials,current
+HOOD,Financials,current
+HPE,Information Technology,current
+HPQ,Information Technology,current
+HRL,Consumer Staples,current
+HSIC,Health Care,current
+HST,Real Estate,current
+HSY,Consumer Staples,current
+HUBB,Industrials,current
+HUM,Health Care,current
+HWM,Industrials,current
+IBKR,Financials,current
+IBM,Information Technology,current
+ICE,Financials,current
+IDXX,Health Care,current
+IEX,Industrials,current
+IFF,Materials,current
+INCY,Health Care,current
+INTC,Information Technology,current
+INTU,Information Technology,current
+INVH,Real Estate,current
+IP,Materials,current
+IQV,Health Care,current
+IR,Industrials,current
+IRM,Real Estate,current
+ISRG,Health Care,current
+IT,Information Technology,current
+ITW,Industrials,current
+IVZ,Financials,current
+J,Industrials,current
+JBHT,Industrials,current
+JBL,Information Technology,current
+JCI,Industrials,current
+JKHY,Financials,current
+JNJ,Health Care,current
+JPM,Financials,current
+KDP,Consumer Staples,current
+KEY,Financials,current
+KEYS,Information Technology,current
+KHC,Consumer Staples,current
+KIM,Real Estate,current
+KKR,Financials,current
+KLAC,Information Technology,current
+KMB,Consumer Staples,current
+KMI,Energy,current
+KO,Consumer Staples,current
+KR,Consumer Staples,current
+KVUE,Consumer Staples,current
+L,Financials,current
+LDOS,Industrials,current
+LEN,Consumer Discretionary,current
+LH,Health Care,current
+LHX,Industrials,current
+LII,Industrials,current
+LIN,Materials,current
+LITE,Information Technology,current
+LLY,Health Care,current
+LMT,Industrials,current
+LNT,Utilities,current
+LOW,Consumer Discretionary,current
+LRCX,Information Technology,current
+LULU,Consumer Discretionary,current
+LUV,Industrials,current
+LVS,Consumer Discretionary,current
+LYB,Materials,current
+LYV,Communication Services,current
+MA,Financials,current
+MAA,Real Estate,current
+MAR,Consumer Discretionary,current
+MAS,Industrials,current
+MCD,Consumer Discretionary,current
+MCHP,Information Technology,current
+MCK,Health Care,current
+MCO,Financials,current
+MDLZ,Consumer Staples,current
+MDT,Health Care,current
+MET,Financials,current
+META,Communication Services,current
+MGM,Consumer Discretionary,current
+MKC,Consumer Staples,current
+MLM,Materials,current
+MMM,Industrials,current
+MNST,Consumer Staples,current
+MO,Consumer Staples,current
+MOS,Materials,current
+MPC,Energy,current
+MPWR,Information Technology,current
+MRK,Health Care,current
+MRNA,Health Care,current
+MRSH,Financials,current
+MS,Financials,current
+MSCI,Financials,current
+MSFT,Information Technology,current
+MSI,Information Technology,current
+MTB,Financials,current
+MTD,Health Care,current
+MU,Information Technology,current
+NCLH,Consumer Discretionary,current
+NDAQ,Financials,current
+NDSN,Industrials,current
+NEE,Utilities,current
+NEM,Materials,current
+NFLX,Communication Services,current
+NI,Utilities,current
+NKE,Consumer Discretionary,current
+NOC,Industrials,current
+NOW,Information Technology,current
+NRG,Utilities,current
+NSC,Industrials,current
+NTAP,Information Technology,current
+NTRS,Financials,current
+NUE,Materials,current
+NVDA,Information Technology,current
+NVR,Consumer Discretionary,current
+NWS,Communication Services,current
+NWSA,Communication Services,current
+NXPI,Information Technology,current
+O,Real Estate,current
+ODFL,Industrials,current
+OKE,Energy,current
+OMC,Communication Services,current
+ON,Information Technology,current
+ORCL,Information Technology,current
+ORLY,Consumer Discretionary,current
+OTIS,Industrials,current
+OXY,Energy,current
+PANW,Information Technology,current
+PAYX,Industrials,current
+PCAR,Industrials,current
+PCG,Utilities,current
+PEG,Utilities,current
+PEP,Consumer Staples,current
+PFE,Health Care,current
+PFG,Financials,current
+PG,Consumer Staples,current
+PGR,Financials,current
+PH,Industrials,current
+PHM,Consumer Discretionary,current
+PKG,Materials,current
+PLD,Real Estate,current
+PLTR,Information Technology,current
+PM,Consumer Staples,current
+PNC,Financials,current
+PNR,Industrials,current
+PNW,Utilities,current
+PODD,Health Care,current
+POOL,Consumer Discretionary,current
+PPG,Materials,current
+PPL,Utilities,current
+PRU,Financials,current
+PSA,Real Estate,current
+PSKY,Communication Services,current
+PSX,Energy,current
+PTC,Information Technology,current
+PWR,Industrials,current
+PYPL,Financials,current
+Q,Information Technology,current
+QCOM,Information Technology,current
+RCL,Consumer Discretionary,current
+REG,Real Estate,current
+REGN,Health Care,current
+RF,Financials,current
+RJF,Financials,current
+RL,Consumer Discretionary,current
+RMD,Health Care,current
+ROK,Industrials,current
+ROL,Industrials,current
+ROP,Information Technology,current
+ROST,Consumer Discretionary,current
+RSG,Industrials,current
+RTX,Industrials,current
+RVTY,Health Care,current
+SATS,Communication Services,current
+SBAC,Real Estate,current
+SBUX,Consumer Discretionary,current
+SCHW,Financials,current
+SHW,Materials,current
+SJM,Consumer Staples,current
+SLB,Energy,current
+SMCI,Information Technology,current
+SNA,Industrials,current
+SNDK,Information Technology,current
+SNPS,Information Technology,current
+SO,Utilities,current
+SOLV,Health Care,current
+SPG,Real Estate,current
+SPGI,Financials,current
+SRE,Utilities,current
+STE,Health Care,current
+STLD,Materials,current
+STT,Financials,current
+STX,Information Technology,current
+STZ,Consumer Staples,current
+SW,Materials,current
+SWK,Industrials,current
+SWKS,Information Technology,current
+SYF,Financials,current
+SYK,Health Care,current
+SYY,Consumer Staples,current
+T,Communication Services,current
+TAP,Consumer Staples,current
+TDG,Industrials,current
+TDY,Information Technology,current
+TECH,Health Care,current
+TEL,Information Technology,current
+TER,Information Technology,current
+TFC,Financials,current
+TGT,Consumer Staples,current
+TJX,Consumer Discretionary,current
+TKO,Communication Services,current
+TMO,Health Care,current
+TMUS,Communication Services,current
+TPL,Energy,current
+TPR,Consumer Discretionary,current
+TRGP,Energy,current
+TRMB,Information Technology,current
+TROW,Financials,current
+TRV,Financials,current
+TSCO,Consumer Discretionary,current
+TSLA,Consumer Discretionary,current
+TSN,Consumer Staples,current
+TT,Industrials,current
+TTD,Communication Services,current
+TTWO,Communication Services,current
+TXN,Information Technology,current
+TXT,Industrials,current
+TYL,Information Technology,current
+UAL,Industrials,current
+UBER,Industrials,current
+UDR,Real Estate,current
+UHS,Health Care,current
+ULTA,Consumer Discretionary,current
+UNH,Health Care,current
+UNP,Industrials,current
+UPS,Industrials,current
+URI,Industrials,current
+USB,Financials,current
+V,Financials,current
+VEEV,Health Care,current
+VICI,Real Estate,current
+VLO,Energy,current
+VLTO,Industrials,current
+VMC,Materials,current
+VRSK,Industrials,current
+VRSN,Information Technology,current
+VRT,Industrials,current
+VRTX,Health Care,current
+VST,Utilities,current
+VTR,Real Estate,current
+VTRS,Health Care,current
+VZ,Communication Services,current
+WAB,Industrials,current
+WAT,Health Care,current
+WBD,Communication Services,current
+WDAY,Information Technology,current
+WDC,Information Technology,current
+WEC,Utilities,current
+WELL,Real Estate,current
+WFC,Financials,current
+WM,Industrials,current
+WMB,Energy,current
+WMT,Consumer Staples,current
+WRB,Financials,current
+WSM,Consumer Discretionary,current
+WST,Health Care,current
+WTW,Financials,current
+WY,Real Estate,current
+WYNN,Consumer Discretionary,current
+XEL,Utilities,current
+XOM,Energy,current
+XYL,Industrials,current
+XYZ,Financials,current
+YUM,Consumer Discretionary,current
+ZBH,Health Care,current
+ZBRA,Information Technology,current
+ZTS,Health Care,current
+AAL,,removed_2024
+ADS,,removed_2020
+AIV,,removed_2020
+ALK,,removed_2023
+AMTM,,removed_2024
+BBWI,,removed_2024
+BIO,,removed_2024
+BWA,,removed_2025
+CE,,removed_2025
+CMA,,removed_2024
+COTY,,removed_2020
+CPRI,,removed_2020
+CZR,,removed_2025
+DISH,,removed_2023
+DXC,,removed_2023
+EMN,,removed_2025
+ENPH,,removed_2025
+ETSY,,removed_2024
+FBHS,,removed_2022
+FLS,,removed_2021
+FMC,,removed_2025
+GPS,,removed_2022
+HBI,,removed_2021
+HFC,,removed_2021
+HOG,,removed_2020
+HP,,removed_2020
+HRB,,removed_2020
+ILMN,,removed_2024
+IPGP,,removed_2022
+JWN,,removed_2020
+KMX,,removed_2025
+KSS,,removed_2020
+LEG,,removed_2021
+LKQ,,removed_2025
+LNC,,removed_2023
+LUMN,,removed_2023
+LW,,removed_2026
+M,,removed_2020
+MBC,,removed_2022
+MHK,,removed_2025
+MKTX,,removed_2025
+MOH,,removed_2026
+MTCH,,removed_2026
+NOV,,removed_2021
+NWL,,removed_2023
+OGN,,removed_2023
+PAYC,,removed_2026
+PENN,,removed_2022
+PRGO,,removed_2021
+PVH,,removed_2022
+QRVO,,removed_2024
+RHI,,removed_2024
+RTN,,removed_2020
+SEDG,,removed_2023
+SEE,,removed_2023
+SLG,,removed_2021
+SOLS,,removed_2025
+TFX,,removed_2025
+UA,,removed_2022
+UAA,,removed_2022
+UNM,,removed_2021
+VFC,,removed_2024
+VNO,,removed_2023
+VNT,,removed_2021
+WHR,,removed_2024
+WU,,removed_2021
+XRAY,,removed_2024
+XRX,,removed_2021
+ZION,,removed_2024
+SPY,,benchmark

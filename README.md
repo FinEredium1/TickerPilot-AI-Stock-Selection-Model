@@ -1,139 +1,71 @@
-# TickerPilot-AI-Stock-Selection-Model
-Cross Selection model to predict bullish or bearish trends in short term for stocks
+# Stock Ranker
 
-Project outline with time estimates
-0) Define the goal and constraints
+Long-only, weekly-rebalanced stock ranking system. See `ROADMAP.md` for the full
+plan and locked decisions, `WORKLOG.md` for what happened each phase.
 
-Deliverable: A one-paragraph spec that removes ambiguity.
+> **2026-07-06: the pipeline was rebuilt after an external code review found
+> lookahead bugs (WORKLOG Phase 3.5). All previously generated artifacts in
+> `data/processed/` are stale — rerun everything in order. The old V2 result
+> (IC +0.021) is void.**
 
-Universe size target (ex: 200 to 500 liquid US stocks)
+## Corrected rerun (current step)
 
-Holding period (1 day vs 2 to 5 days)
+```
+python -m unittest discover -s tests   # 29 tests must pass first
+python run_phase1.py   # refresh download + panel + universe + validation
+python run_phase2.py   # re-validates, then features + walk-forward models
+python run_phase3.py   # net-of-cost backtest vs benchmarks
+```
 
-Long-only vs long-short (start long-only)
+What to expect:
 
-Rebalance frequency
+- **Phase 1 validation may hard-fail** on coverage gaps for delisted universe
+  members. That's by design (fail-closed). Don't relax the gate — bring me
+  `data/processed/validation_report.txt` and we resolve each name explicitly.
+- **Phase 3 may raise `MissingReturnError`** for a held ticker with no return
+  (delisting/halt). Same procedure: each case gets an explicit, documented
+  resolution or scenario bounds (0%/−30%/−100%), never a silent 0%.
+- The rerun is **diagnostic, not confirmatory** — 2020–2026 is development
+  data. Stop rule pre-registered in WORKLOG Phase 3.5: corrected V2 must beat
+  naive momentum net of costs and stay positive at 2x costs, else the
+  price-only branch closes and we pivot to forward sentiment.
 
-What counts as “tradeable” (liquidity filter)
-Time: 2 to 4 hours
+## Phase 1 — Data Infrastructure
 
-1) Learn the minimum market mechanics needed
+The download must run on **your machine** (the sandbox can't reach market data
+APIs). One-time setup, then one command:
 
-Deliverable: Understand return, log return, bid-ask spread, slippage, turnover, market beta, why costs matter.
-Time: 6 to 10 hours (about 1 week)
+```
+cd C:\Users\21980\Desktop\stock_ranker
+pip install -r requirements.txt
+python run_phase1.py
+```
 
-2) Data and labeling design (the part that prevents self-sabotage)
+This runs four steps (each can also be run alone via `python -m src.ingest.<step>`):
 
-Deliverable: A clear definition of:
+1. **download_prices** — pulls daily OHLCV since 2014 for all 572 candidates in
+   `data/raw/candidates.csv` (current S&P 500 + ex-members removed for market-cap
+   decline since 2015). Takes ~15-30 min. Resumable — rerun if interrupted.
+   Failures land in `data/raw/download_failures.csv`; acquired/delisted names
+   failing is expected.
+2. **build_panel** — merges everything into `data/processed/panel.parquet`,
+   one row per (date, ticker), with dollar volume and daily returns.
+3. **select_universe** — picks the top 100 by *prior-year* median dollar volume,
+   per year since 2016 (point-in-time, no lookahead) → `data/processed/universe.csv`.
+4. **validate** — writes `data/processed/validation_report.txt`. Hard failures
+   (duplicates, bad prices) must be fixed; soft flags (extreme returns,
+   delistings) need eyeballing, not necessarily fixing.
 
-Exactly what data you use (OHLCV, adjusted close, etc.)
+### Known limitations (documented, accepted for now)
 
-Exactly what you predict (close-to-close next-day return, or open-to-close, etc.)
+- **Residual survivorship bias:** companies acquired/delisted since 2015 are
+  missing (yfinance has no data for them). Since large-cap acquisitions usually
+  happen at a premium, excluding them slightly *understates* backtest returns —
+  the safe direction.
+- yfinance is a free, unofficial source. If validation shows widespread split or
+  adjustment errors, the planned upgrade path is a paid source (Tiingo / Polygon).
 
-Exactly when decisions are made (after close) and when trades occur (next open or next close)
+### Phase 1 exit criteria (from ROADMAP.md)
 
-How to avoid leakage and survivorship bias (conceptually, not code yet)
-Time: 6 to 12 hours (about 1 week)
-
-3) Universe selection and filtering rules
-
-Deliverable: A written rule for building your daily stock list, for example:
-
-“Top 300 by 20-day average dollar volume, price above $5, exclude ADRs if desired”
-Also decide whether you allow the universe to change daily (usually yes).
-Time: 4 to 8 hours
-
-4) Feature design (simple, robust signals)
-
-Deliverable: A feature list and why each exists. Start with 10 to 30 features, like:
-
-1d, 5d, 10d returns
-
-rolling vol (5, 20)
-
-MA ratios (price / MA10, price / MA20)
-
-volume shock (vol / vol20)
-
-range measures (high-low normalized)
-Also decide normalization style (cross-sectional z-score per day is common).
-Time: 8 to 16 hours (1 to 2 weeks)
-
-5) Baselines before neural nets
-
-Deliverable: 2 to 3 baseline strategies you can benchmark against:
-
-Random ranking baseline
-
-Momentum baseline (rank by past 5d return)
-
-Mean reversion baseline (rank by negative 1d return)
-Reason: if ML cannot beat these, stop and fix foundations.
-Time: 4 to 8 hours
-
-6) Backtesting framework design (conceptual first, then implement later)
-
-Deliverable: A backtest spec that includes:
-
-Walk-forward splits (train, validate, test in time order)
-
-Rebalance logic
-
-Transaction cost model (ex: 5 to 10 bps per side)
-
-Position sizing rules (equal weight, max weight caps)
-
-Metrics: cumulative return, Sharpe, max drawdown, turnover, IC
-Time: 8 to 14 hours (about 1 week)
-
-7) Modeling approach selection (what you will train and why)
-
-Deliverable: Choose one of these as your first model:
-
-Regression: predict next-day return
-
-Classification: predict top quantile vs rest
-
-Ranking loss: optimize ordering directly (later, not first)
-Pick loss, evaluation metrics, and how you will early stop.
-Time: 6 to 10 hours
-
-8) Risk controls and “don’t blow up” rules
-
-Deliverable: A simple risk overlay:
-
-Max positions, max weight per name
-
-Sector caps (optional)
-
-Volatility scaling (optional)
-
-Market exposure control (optional: neutralize beta)
-Time: 4 to 8 hours
-
-9) First full end-to-end prototype
-
-Deliverable: One complete run that produces:
-
-Daily predictions
-
-Daily portfolio holdings
-
-Backtest curve with costs
-
-Metrics report (Sharpe, drawdown, turnover, IC)
-Time: 1 to 2 weeks (mostly implementation and debugging)
-
-10) Iteration loop (the “research” phase)
-
-Deliverable: A repeatable process to test changes, not vibes:
-
-Feature tweaks
-
-Rebalance frequency changes
-
-Different universes
-
-Different model sizes and regularization
-Stop criteria: improvement is stable across time splits, not only one period.
-Time: 2 to 6 weeks (ongoing)
+Clean (date, ticker) panel, no hard validation failures, spot-checked against
+known prices. Once that's confirmed → Phase 2 (baseline signal).

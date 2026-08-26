@@ -1,0 +1,20 @@
+# Environments / caches
+.venv/
+__pycache__/
+*.pyc
+*.pyo
+*.tmp
+
+# Large data artifacts: regenerable from the spines + provenance, never versioned.
+# The audit trail lives in data/manifests/*.json (SHA-256 of every artifact),
+# the provenance CSVs, and WORKLOG.md -- those ARE committed.
+*.parquet
+data/raw/prices/
+data/external/raw/
+data/processed/*.csv
+!data/processed/universe.csv
+data/raw/download_provenance.csv
+
+# Reviewer bundles are rebuilt per round from committed sources
+work_so_far/
+*.zip

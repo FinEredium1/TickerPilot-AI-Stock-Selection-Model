@@ -1,0 +1,60 @@
+Multivariate stock predictor
+
+
+
+Different granularity of historical prices
+
+
+RSI, MACD, Volume (find more variables you think might be important. Ask gpt)
+
+
+Get news sentiment from AI reasoning model everyday (encourage higher Brier score, you might want to use RL) 
+[Note: This part might be hard to replicate in backtesting]
+[Note2: Brier score might not be a good measure here. Experiment with different metrics]
+[Note3: Maybe add SEC docs as features during backtesting]
+
+
+Use linear regression on the data. Try embedding to a higher dimension first and experiment beyond linear functions
+
+
+Note this is for a specific stock only. For now, target is predicting bullish or bearish (kind of like using regression for classification) but you can try experimenting with predicting price outright 
+
+
+Penalize daily medium drops in price hard. (Idea: Alternating pattern)
+I think at this part, think creatively. Refer back to all the signals you used to trade. Find out how to quantify them
+
+
+can you pull the options trading data? When does call/put overtake each other? How well does that correspond to underlying stock price?
+
+
+
+
+HUGE NOTE FOR SCALING:
+
+GPT’s cross ranking idea derives from what comes after this. 
+Let’s say we calculate bullish/bearish scores for day t_i+1 for 10 different stocks. The scoring algorithm/model is treated as blackbox. 
+Known features of this blackbox includes the return of the other 9 stocks on that day to understand how stock A moves relative to others. You might not need all 9 stocks as features if you use PCA.
+Then once your model spits out an score, the Idea is to take average of all the scores and perform: 
+relative_ret_i = (score_i - mean(score_i))
+We long top k ascending and short k descending
+
+
+GPT’s supervised model idea is a model that uses return as ground truth. GPT thinks given our features (prev day return and whatever else + possibly news element), the model will never able to accurately predict the label.
+This is good for us since there will be helpful noise in the model that might take care of the randomness
+What we are tracking isn’t the accurate label but the ordering. Like lets say we got 4 stocks:
+True returns: A = 2%, B = 1%, C = -1%
+Model predicts: A = 0.3%, B = 0.1%, C = -0.2%
+Note here that ordering is maintained. A predicts to have highest return and C might have loss. This is learned
+Important: There’s a normalization aspect here that i don’t yet understand. Regularize with elastic net
+
+
+More recent info/datapoints might need more weight. Check out EWMA. This might be a data normalization or feature engineering thing rather than changing the model fundamentally. You can do the other way which is called WLS 
+Use timeseries models to predict features for day t_i+1 and then use that as features in your LR model
+Feature validation using that guy’s two pass system 
+
+
+Robinhood mcp trading:
+
+
+
+agent.robinhood.com/mcp/trading

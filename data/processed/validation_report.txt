@@ -1,0 +1,21 @@
+Panel: 1,706,868 rows, 564 tickers, 2014-01-02 to 2026-07-17
+
+HARD FAILURES (0):
+none
+
+SOFT FLAGS (15):
+extreme return +52.3% AMD 2016-04-22 (check split adjustment)
+extreme return -53.9% APA 2020-03-09 (check split adjustment)
+extreme return +67.7% BLDR 2015-04-13 (check split adjustment)
+extreme return +55.7% CPRI 2023-08-10 (check split adjustment)
+extreme return +56.0% CVNA 2023-06-08 (check split adjustment)
+extreme return -53.1% GL 2024-04-11 (check split adjustment)
+extreme return +50.4% HOOD 2021-08-04 (check split adjustment)
+extreme return +93.1% LUMN 2024-08-06 (check split adjustment)
+extreme return -52.0% OXY 2020-03-09 (check split adjustment)
+extreme return -52.4% PCG 2019-01-14 (check split adjustment)
+extreme return +74.6% PCG 2019-01-24 (check split adjustment)
+extreme return +70.2% SATS 2025-08-26 (check split adjustment)
+extreme return -52.9% TRGP 2020-03-09 (check split adjustment)
+sub-$1 prices: CVNA, ENPH, LUMN, NVDA
+1 tickers end >30 days before 2026-07-17 (investigate terminal events/data gaps): SEE

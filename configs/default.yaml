@@ -1,0 +1,32 @@
+# Phase 1 data configuration
+data:
+  start_date: "2014-01-01"      # 2 extra years before first universe year (trailing stats)
+  candidates_file: "data/raw/candidates.csv"
+  prices_dir: "data/raw/prices"
+  panel_file: "data/processed/panel.parquet"
+  universe_file: "data/processed/universe.csv"
+
+download:
+  stale_after_days: 7           # refresh files whose last observation is older than this
+  refresh_overlap_days: 14      # re-fetch an overlap so vendor revisions are incorporated
+  min_rows: 50                  # reject empty/trivially short histories
+  timeout_seconds: 30
+  required_fresh_statuses:      # a failed refresh for these statuses stops Phase 1
+    - current
+    - benchmark
+
+universe:
+  first_year: 2016              # first year with a selected universe
+  top_n: 400                    # stocks per year (expanded from 100, pre-registered 2026-06-10)
+  min_trading_days: 200         # required coverage in selection year (Y-1)
+  selection_metric: "median_dollar_volume"
+
+costs:
+  per_side_bps: 7.5             # spread + slippage assumption for liquid large-caps
+
+validation:
+  max_abs_daily_return: 0.50    # flag possible split/data errors above this
+  min_price: 1.0                # flag sub-$1 prices
+  min_universe_coverage: 0.95   # below this is a hard failure, not an assumed delisting
+  calendar_ticker: "SPY"        # use its sessions as the expected US trading calendar
+  stale_after_days: 30

@@ -1,0 +1,11 @@
+ticker,reason,note,verified_date
+ADS,no_vendor_history,Yahoo purged after delisting; 404/no timezone,2026-07-18
+CMA,no_vendor_history,Yahoo 404 quote not found,2026-07-18
+DISH,no_vendor_history,Yahoo purged after delisting,2026-07-18
+FBHS,no_vendor_history,Yahoo purged after delisting,2026-07-18
+GPS,no_vendor_history,Yahoo purged after delisting,2026-07-18
+HBI,no_vendor_history,Yahoo purged after delisting,2026-07-18
+HFC,no_vendor_history,Yahoo purged after delisting,2026-07-18
+JWN,no_vendor_history,Yahoo purged after delisting,2026-07-18
+RTN,no_vendor_history,Yahoo purged after delisting,2026-07-18
+SEE,terminal_no_refresh,delisted; local history through 2026-03-26 preserved,2026-07-18

@@ -1,0 +1,11 @@
+run_utc,ticker,status,reason,usable_existing_preserved
+2026-07-19T01:38:55+00:00,ADS,removed_2020,vendor returned no rows,False
+2026-07-19T01:38:55+00:00,CMA,removed_2024,vendor returned no rows,False
+2026-07-19T01:38:55+00:00,DISH,removed_2023,vendor returned no rows,False
+2026-07-19T01:38:55+00:00,FBHS,removed_2022,vendor returned no rows,False
+2026-07-19T01:38:55+00:00,GPS,removed_2022,vendor returned no rows,False
+2026-07-19T01:38:55+00:00,HBI,removed_2021,vendor returned no rows,False
+2026-07-19T01:38:55+00:00,HFC,removed_2021,vendor returned no rows,False
+2026-07-19T01:38:55+00:00,JWN,removed_2020,vendor returned no rows,False
+2026-07-19T01:38:55+00:00,RTN,removed_2020,vendor returned no rows,False
+2026-07-19T01:38:55+00:00,SEE,removed_2023,vendor returned no rows,True

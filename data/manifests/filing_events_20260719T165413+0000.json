@@ -1,0 +1,24 @@
+{
+  "name": "filing_events",
+  "created_utc": "2026-07-19T16:54:13+00:00",
+  "src_tree_sha256": "2629bd6c4a5177c55be28bfa979aa94a5c8a70791a9da70e06541c9d7ec6cbb4",
+  "inputs": [
+    {
+      "path": "data\\external\\form4_events.parquet",
+      "sha256": "c8a145dde098cf910282753aef90a3e6732f60994a3e20abce81bb340f6052df",
+      "bytes": 679687,
+      "mtime_utc": "2026-07-19T02:18:25.655085+00:00"
+    }
+  ],
+  "outputs": [
+    {
+      "path": "data\\external\\filing_events.parquet",
+      "sha256": "d69ed94ccdd61252e3bc35e1f290668bb9b04946958084f303fcfab5e5f26a59",
+      "bytes": 95305,
+      "mtime_utc": "2026-07-19T16:54:13.340589+00:00"
+    }
+  ],
+  "extra": {
+    "failures": 0
+  }
+}
